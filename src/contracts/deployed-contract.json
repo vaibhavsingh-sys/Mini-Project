@@ -1,0 +1,9 @@
+{
+  "contractAddress": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "transactionHash": "0x71145e63b71537bae7fe7eec8e259a182ef0c3b37bbc2695672f40a99506b5b8",
+  "blockNumber": 1,
+  "chainId": "31337",
+  "networkName": "localhost",
+  "deployerAddress": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "deployedAt": "2026-10-09T06:47:40.281Z"
+}
